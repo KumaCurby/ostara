@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ostara — suivi de cycle 100 % privé</title>
+<meta name="description" content="Ostara : journal de cycle menstruel et de fertilité, 100 % local, sans compte, sans publicité, sans pistage. FR · EN · ES · PT · DE." />
+<style>
+  :root{
+    --accent:#7E57C2; --accent-deep:#512DA8; --bg:#faf7ff; --fg:#241f33;
+    --muted:#6b6480; --card:#ffffff; --line:#ece5f7;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#171223; --fg:#efeaf7; --muted:#b3a9c9; --card:#221a33; --line:#33294a; }
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg); color:var(--fg); line-height:1.6; }
+  a{ color:var(--accent-deep); }
+  .wrap{ max-width:960px; margin:0 auto; padding:0 20px; }
+  header.hero{ text-align:center; padding:64px 20px 40px;
+    background:linear-gradient(160deg,#f3edfb,#e5d9f7); }
+  @media (prefers-color-scheme: dark){ header.hero{ background:linear-gradient(160deg,#241b38,#1b1430);} }
+  .logo{ width:112px; height:112px; border-radius:26px; box-shadow:0 8px 24px rgba(80,45,168,.18); }
+  h1{ font-size:44px; margin:16px 0 4px; color:var(--accent-deep); letter-spacing:-.5px; }
+  .tagline{ font-size:20px; color:var(--muted); margin:0 0 18px; }
+  .chips{ display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin:8px 0 4px; }
+  .chip{ background:var(--card); border:1px solid var(--line); border-radius:999px;
+    padding:7px 15px; font-size:14px; font-weight:600; color:var(--accent-deep); }
+  section{ padding:44px 0; }
+  h2{ font-size:26px; color:var(--accent-deep); margin:0 0 20px; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+  .feat{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  .feat h3{ margin:.2em 0 .3em; font-size:17px; }
+  .feat p{ margin:0; color:var(--muted); font-size:15px; }
+  .emoji{ font-size:26px; }
+  .shots{ display:flex; gap:14px; overflow-x:auto; padding:6px 2px 14px; }
+  .shots img{ height:520px; border-radius:22px; border:1px solid var(--line);
+    box-shadow:0 8px 22px rgba(80,45,168,.12); }
+  .privacy{ background:var(--card); border:1px solid var(--line); border-radius:20px; padding:26px; }
+  .privacy ul{ margin:.4em 0 0; padding-left:1.1em; } .privacy li{ margin:.3em 0; }
+  .cta{ text-align:center; }
+  .btn{ display:inline-block; background:var(--accent-deep); color:#fff; text-decoration:none;
+    padding:12px 22px; border-radius:12px; font-weight:600; margin:6px; }
+  .btn.ghost{ background:transparent; color:var(--accent-deep); border:1.5px solid var(--accent-deep); }
+  .soon{ color:var(--muted); font-size:14px; margin-top:10px; }
+  footer{ text-align:center; color:var(--muted); font-size:13px; padding:34px 20px 50px; border-top:1px solid var(--line); }
+  .disc{ font-size:13px; color:var(--muted); text-align:center; margin-top:8px; }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <img class="logo" src="icon.png" alt="Ostara" />
+    <h1>Ostara</h1>
+    <p class="tagline">Ton cycle menstruel &amp; ta fertilité, en toute intimité.</p>
+    <div class="chips">
+      <span class="chip">100 % local</span>
+      <span class="chip">sans compte</span>
+      <span class="chip">sans publicité</span>
+      <span class="chip">sans pistage</span>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section>
+      <h2>Ce que fait Ostara</h2>
+      <div class="grid">
+        <div class="feat"><div class="emoji">🌙</div><h3>Suivi de cycle</h3><p>Règles, ovulation, fenêtre fertile, symptômes, humeur, sommeil.</p></div>
+        <div class="feat"><div class="emoji">📅</div><h3>Calendrier clair</h3><p>Chaque phase du cycle colorée d'un coup d'œil.</p></div>
+        <div class="feat"><div class="emoji">📈</div><h3>Courbes</h3><p>Température basale, poids, tension — avec repères d'ovulation.</p></div>
+        <div class="feat"><div class="emoji">🩺</div><h3>Rapport médecin</h3><p>Aperçu à l'écran puis export PDF ou CSV, à ton initiative.</p></div>
+        <div class="feat"><div class="emoji">🤰</div><h3>Grossesse &amp; post-partum</h3><p>Semaines, mouvements, contractions, lochies, tétées.</p></div>
+        <div class="feat"><div class="emoji">🔒</div><h3>Privé par conception</h3><p>Sauvegarde chiffrée, verrouillage optionnel, tout hors ligne.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Aperçu</h2>
+      <div class="shots">
+        <img src="shot1.png" alt="Accueil" loading="lazy" />
+        <img src="shot2.png" alt="Calendrier" loading="lazy" />
+        <img src="shot3.png" alt="Courbe" loading="lazy" />
+        <img src="shot4.png" alt="Rapport" loading="lazy" />
+      </div>
+    </section>
+
+    <section>
+      <h2>La confidentialité d'abord</h2>
+      <div class="privacy">
+        <p>Contrairement à beaucoup d'apps de suivi de cycle, Ostara ne monétise pas tes données&nbsp;:</p>
+        <ul>
+          <li>Tout reste <strong>sur ton téléphone</strong> — aucun serveur, aucun compte.</li>
+          <li>Aucune publicité, aucun pisteur, aucun SDK d'analyse.</li>
+          <li>Fonctionne <strong>entièrement hors ligne</strong>.</li>
+          <li>Sauvegarde <strong>chiffrée</strong> par mot de passe, que tu exportes et gardes.</li>
+        </ul>
+        <p class="disc">Ostara est un outil de suivi et d'information, <strong>non médical</strong> : il ne pose pas de diagnostic et ne remplace pas l'avis d'un professionnel de santé.</p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Bientôt disponible</h2>
+      <a class="btn" href="https://kumacurby.github.io/ostara-legal/">Politique de confidentialité</a>
+      <a class="btn ghost" href="https://kumacurby.github.io/ostara-legal/support.html">Support</a>
+      <p class="soon">Bientôt sur Google Play et l'App Store · Disponible en français, anglais, espagnol, portugais et allemand.</p>
+    </section>
+  </div>
+
+  <footer>© Ostara — application locale, sans collecte de données.</footer>
+</body>
+</html>
